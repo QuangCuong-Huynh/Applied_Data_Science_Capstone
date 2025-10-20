@@ -1,7 +1,4 @@
 # Applied_Data_Science_Capstone
-Absolutely ✅ — here’s your **fully filled-out, professional `README.md` research report** for the **SpaceX Launch Records Dashboard project** (based on your Dash app code and dataset `spacex_launch_dash.csv`).
-
-It’s formatted cleanly for GitHub or any academic/data portfolio repository.
 
 ---
 
